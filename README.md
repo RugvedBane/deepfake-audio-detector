@@ -141,9 +141,3 @@ Then open `http://localhost:8501` in your browser.
 - Recall is 0.824 due to unseen attack types (A07-A19) in the test set that were never present during training
 - SQLite database resets on every Railway redeploy so monitoring data is not persistent
 - YouTube URL input is disabled on the hosted version because Railway server IPs are blocked by YouTube's bot detection
-
-## Future Improvements
-
-- Train on WaveFake dataset to cover modern neural vocoders (HiFi-GAN, MelGAN, WaveGlow) and improve generalization to real-world AI-generated voices
-- Replace SQLite with PostgreSQL for persistent monitoring data
-- Add CNN+LSTM model as a comparison baseline against EfficientNet-B0
